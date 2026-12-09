@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Barton Edgerton">
+<title>Barton Edgerton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and formal
+   IDEA the title page of a bound scholarly volume
+   PICTURE the name itself, set large, with a fine rule beneath
+   COLOUR deep library green ground, warm parchment ink, muted brass rule
+   TYPE Cormorant Garamond for everything
+   LAYOUT one screen, name centred optically, same on phone */
+:root{color-scheme:dark;--bg:#14261f;--bg2:#0f1d18;--ink:#efe6d2;--rule:#b39a68}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:radial-gradient(ellipse at 50% 42%,var(--bg) 0%,var(--bg2) 100%) fixed;background-color:var(--bg2);color:var(--ink);font-family:"Cormorant Garamond","EB Garamond",Garamond,"Times New Roman",Georgia,serif;display:grid;place-items:center;min-height:100svh;padding-left:max(6vw,16px,env(safe-area-inset-left,0px));padding-right:max(6vw,16px,env(safe-area-inset-right,0px));padding-block:max(6vh,24px)}
+main{text-align:center;transform:translateY(-4vh)}
+h1{font-weight:500;font-size:clamp(2.75rem,9vw,6.5rem);line-height:1.05;letter-spacing:.01em;text-wrap:balance}
+.rule{width:clamp(56px,10vw,110px);height:1px;background:var(--rule);margin:clamp(20px,3vw,32px) auto 0;opacity:.85}
+@media(prefers-reduced-motion:no-preference){main{animation:in 1.4s ease-out both}@keyframes in{from{opacity:0;transform:translateY(-2vh)}to{opacity:1;transform:translateY(-4vh)}}}
+</style>
+</head>
+<body>
+<main>
+<h1>Barton Edgerton</h1>
+<div class="rule" aria-hidden="true"></div>
+</main>
+</body>
+</html>
